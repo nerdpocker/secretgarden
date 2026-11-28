@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Toko Bunga Rahasia</title>
+<title>Anraki Flower House</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Quicksand:wght@500;700&family=Dancing+Script:wght@500;700&display=swap">
 <style>
 :root{--wall:#d3e6d6;--wall2:#bcd7c1;--wood:#b07b4f;--wood-d:#7d5033;--ink:#1f3a2d;--paper:#fffbf5;--paper-ink:#3b2530;--accent:#d94f7a;--brass:#b88a2a;--door:#1f4a3a;
@@ -159,7 +159,7 @@ header.top p{font-family:"Quicksand",sans-serif;font-size:1.05rem;font-weight:50
 .card .pesan{font-family:"Pinyon Script",cursive;font-size:1.9rem;line-height:1.45}
 .receipt .note{font-family:"Pinyon Script",cursive;font-size:1.7rem}
 .btn{font-family:"Quicksand",sans-serif;font-style:normal;font-weight:700;font-size:1rem;letter-spacing:.04em;padding:13px 32px;border:2px solid #fff;color:#4a2f66;text-shadow:none;background:linear-gradient(120deg,#f9a8d4,#c4b5fd,#99f6e4,#f9a8d4) 0 0/250% 100%;animation:shim 6s linear infinite;border-radius:999px;box-shadow:0 0 22px rgba(244,168,212,.75),inset 0 1px 0 rgba(255,255,255,.8)}
-.btn::before{content:"✦";margin-right:.55em}
+.btn::before{content:margin-right:.55em}
 .btn:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 0 34px rgba(196,181,253,.95),inset 0 1px 0 rgba(255,255,255,.8)}
 @keyframes shim{to{background-position:250% 0}}
 .panel{background:linear-gradient(160deg,#fbd0e8,#d3c0f7 55%,#bfeade)}
@@ -237,7 +237,7 @@ main{padding-bottom:230px}
 
 <div class="door" id="door">
   <div class="panel l"></div><div class="panel r"></div>
-  <button class="sign opn" id="masuk">✦ open the door ✦</button>
+  <button class="sign opn" id="masuk">open the door</button>
 </div>
 
 <div class="awning" id="awning"></div>
@@ -272,30 +272,30 @@ main{padding-bottom:230px}
 <script>
 /* ===== UBAH DI SINI ===== */
 const CONFIG = {
-  nama: "Sayang",          // nama / panggilan dia
-  pengirim: "Aku",         // namamu
-  toko: "Toko Bunga Rahasia",
+  nama: "My Love",          // nama / panggilan dia
+  pengirim: "Anraki",         // namamu
+  toko: "Anraki Flower House",
   bunga: [
-    {tipe:"mawar",    nama:"Mawar Merah", warna:"#d6304f", arti:"Cinta yang dalam",
-     pesan:"Dari semua hal yang pernah kupelajari, mencintaimu yang paling mudah."},
-    {tipe:"matahari", nama:"Bunga Matahari", warna:"#f6c12e", arti:"Setia dan ceria",
-     pesan:"Senyummu itu mataharinya aku. Hari seburuk apa pun jadi terang kalau ada kamu."},
-    {tipe:"tulip",    nama:"Tulip Merah Muda", warna:"#ef7fa6", arti:"Kasih yang sempurna",
-     pesan:"Kamu mungkin tidak sempurna, tapi kamu pas banget buat aku."},
-    {tipe:"lavender", nama:"Lavender", warna:"#8f6fd1", arti:"Ketenangan",
-     pesan:"Di dekatmu aku merasa tenang, seperti akhirnya pulang."},
-    {tipe:"daisy",    nama:"Daisy Putih", warna:"#ffffff", arti:"Tulus dan sederhana",
-     pesan:"Hal-hal kecil bersamamu selalu jadi bagian terbaik hariku."},
-    {tipe:"sakura",   nama:"Sakura", warna:"#f7b6cd", arti:"Awal yang indah",
-     pesan:"Bertemu kamu rasanya seperti musim semi yang datang lebih awal."},
-    {tipe:"lili",     nama:"Lili Putih", warna:"#fdf2f6", arti:"Kemurnian dan kasih",
-     pesan:"Kamu bikin aku jadi versi terbaik dari diriku sendiri."},
-    {tipe:"hortensia",nama:"Hortensia Biru", warna:"#6a9be8", arti:"Terima kasih yang tulus",
-     pesan:"Terima kasih sudah sabar, sudah ada, dan sudah memilih bertahan bersamaku."},
-    {tipe:"kosmos",   nama:"Kosmos Oranye", warna:"#f08a4b", arti:"Kedamaian hati",
-     pesan:"Kalau ditanya tempat paling nyaman, jawabannya kamu."},
-    {tipe:"mawar",    nama:"Mawar Peach", warna:"#f4a582", arti:"Rasa syukur",
-     pesan:"Aku bersyukur banget kamu ada di hidupku. Serius."}
+    {tipe:"mawar",    nama:"Rose", warna:"#d6304f", arti:"The Depths of Love",
+     pesan:"Of everything life has taught me, loving you is the one thing that has always come naturally."},
+    {tipe:"matahari", nama:"Sunflower", warna:"#f6c12e", arti:"Faithful and Joyful",
+     pesan:"ou bring sunshine into my days, even when everything else feels grey."},
+    {tipe:"tulip",    nama:"Tulips", warna:"#ef7fa6", arti:"Perfect Love",
+     pesan:"Even though you may not be perfect, you're perfectly right for me."},
+    {tipe:"lavender", nama:"Lavender", warna:"#8f6fd1", arti:"Calmness",
+     pesan:"With you, my heart feels at peace, as if I've finally found the place where I belong."},
+    {tipe:"daisy",    nama:"Daisy", warna:"#ffffff", arti:"Genuine Love",
+     pesan:"It's always the little moments with you that make my day feel special."},
+    {tipe:"sakura",   nama:"Cherry Blossom", warna:"#f7b6cd", arti:"A Beautiful Beginning",
+     pesan:"Finding you felt like spring came early, bringing warmth and color into my world."},
+    {tipe:"lili",     nama:"Lily", warna:"#fdf2f6", arti:"Purity of the Heart",
+     pesan:"Somehow, loving you makes me want to become a better person, not because I have to, but because you inspire me to."},
+    {tipe:"hortensia",nama:"Hydrangea", warna:"#6a9be8", arti:"Endless Thankfulness",
+     pesan:"Thank you for being patient with me, for always being there, and for choosing to stay by my side."},
+    {tipe:"kosmos",   nama:"Cosmos", warna:"#f08a4b", arti:"Serenity of the Soul",
+     pesan:"If comfort had a place, it would be wherever you are."},
+    {tipe:"mawar",    nama:"Peach Rose", warna:"#f4a582", arti:"A Grateful Heart",
+     pesan:"I'm genuinely so grateful to have you in my life. I really mean that"}
   ]
 };
 /* ======================== */
@@ -352,22 +352,22 @@ const flower = (b,d=0) => { const id = "f"+(++U), c = b.warna;
 document.title = CONFIG.toko;
 $("#tName").textContent = CONFIG.toko;
 
-$("#tHi").textContent = `Selamat datang, ${CONFIG.nama}. Silakan lihat-lihat dulu.`;
+$("#tHi").textContent = `Welcome, ${CONFIG.nama}. Feel free to explore.`;
 
 const rack = $("#rack");
 CONFIG.bunga.forEach((b,i) => {
   const el = document.createElement("button");
   el.className = "slot";
   el.innerHTML = flower(b, i*0.12) + `<span class="label">${b.nama}</span>`;
-  el.setAttribute("aria-label", `Buka pesan ${b.nama}`);
+  el.setAttribute("aria-label", `Open ${b.nama}'s Message`);
   el.onclick = () => toggle(i, el);
   rack.appendChild(el);
 });
 
 function progress(){
   $("#prog").textContent = seen.size
-    ? `${seen.size} bunga sudah masuk keranjang. Bayar kapan saja ya.`
-    : "Tap bunga yang kamu suka biar masuk keranjang.";
+    ? `${seen.size} your flowers are in the cart! Take your time, no rush to check out.`
+    : "Pick your favorite flowers and tap to add them to your cart.";
 }
 progress();
 
@@ -448,7 +448,7 @@ $("#bayar").onclick = () => {
     <div class="row"><span>Dibayar dengan</span><span>sayangku</span></div>
     <div class="row"><span>Kembalian</span><span>1 pelukan</span></div>
     <hr>
-    <p class="note">Terima kasih, ${CONFIG.nama}.<br>Datang lagi besok ya.<br>Dari ${CONFIG.pengirim}, dengan cinta.</p>`;
+    <p class="note">Muchas Gracias, ${CONFIG.nama}.<br>Hope to see you again tomorrow!<br>From ${CONFIG.pengirim}, with love.</p>`;
   r.hidden = false;
   r.scrollIntoView({behavior:"smooth", block:"center"});
 };
